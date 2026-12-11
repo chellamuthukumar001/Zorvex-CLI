@@ -4,16 +4,7 @@
 
 # Zorvex
 
-**Terminal-Native AI Coding Agent**
-
-```text
-  ███████╗
-  ╚══███╔╝
-    ███╔╝    Z O R V E X
-   ███╔╝     Build · Plan · Diff · Remember
-  ███████╗
-  ╚══════╝
-```
+**Terminal-Native AI Coding Agent · Build · Plan · Diff · Remember**
 
 **Code directly from your terminal with any model, full codebase awareness, live diffs, and persistent project memory.**
 
