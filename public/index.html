@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zorvex — Terminal-Native AI Coding Agent</title>
+    <style>
+      :root {
+        --bg: #090d16;
+        --panel: #111827;
+        --border: #1f2937;
+        --primary: #22d3ee;
+        --accent: #818cf8;
+        --text: #e2e8f0;
+        --muted: #94a3b8;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        background: radial-gradient(circle at top, #111b2e 0%, var(--bg) 60%);
+        color: var(--text);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem 1rem;
+      }
+      .card {
+        width: 100%;
+        max-width: 760px;
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 2rem;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      }
+      pre.logo {
+        margin: 0 0 1rem;
+        color: var(--primary);
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.9rem;
+        line-height: 1.25;
+      }
+      h1 {
+        margin: 0 0 0.5rem;
+        font-size: 1.9rem;
+      }
+      p.lead {
+        margin: 0 0 1.5rem;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+      .cmd-group {
+        margin-bottom: 1rem;
+      }
+      .label {
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--accent);
+        margin-bottom: 0.35rem;
+        font-weight: 600;
+      }
+      .cmd {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+        background: #060911;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 0.75rem 1rem;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.9rem;
+        overflow-x: auto;
+      }
+      button.copy {
+        background: transparent;
+        color: var(--primary);
+        border: 1px solid #164e63;
+        border-radius: 6px;
+        padding: 0.25rem 0.6rem;
+        cursor: pointer;
+        font-size: 0.78rem;
+        flex-shrink: 0;
+      }
+      button.copy:hover {
+        background: rgba(34, 211, 238, 0.12);
+      }
+      .links {
+        margin-top: 1.5rem;
+        display: flex;
+        gap: 1.25rem;
+        flex-wrap: wrap;
+        font-size: 0.92rem;
+      }
+      a {
+        color: var(--primary);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <pre class="logo">  ███████╗
+  ╚══███╔╝
+    ███╔╝ 
+   ███╔╝  
+  ███████╗
+  ╚══════╝</pre>
+      <h1>Zorvex</h1>
+      <p class="lead">
+        Open-source, terminal-native AI coding agent. Bring your own API key (OpenRouter,
+        Anthropic, OpenAI, Gemini, or Custom OpenAI-compatible) and code with live streaming,
+        colored diffs, persistent memory, and MCP tools.
+      </p>
+
+      <div class="cmd-group">
+        <div class="label">npm (macOS / Linux / Windows)</div>
+        <div class="cmd">
+          <code id="c1">npm install -g zorvex</code>
+          <button class="copy" onclick="copyText('c1', this)">Copy</button>
+        </div>
+      </div>
+
+      <div class="cmd-group">
+        <div class="label">macOS / Linux</div>
+        <div class="cmd">
+          <code id="c2">curl -fsSL https://zorvex-cli.vercel.app/install | bash</code>
+          <button class="copy" onclick="copyText('c2', this)">Copy</button>
+        </div>
+      </div>
+
+      <div class="cmd-group">
+        <div class="label">Windows PowerShell</div>
+        <div class="cmd">
+          <code id="c3">irm https://zorvex-cli.vercel.app/install.ps1 | iex</code>
+          <button class="copy" onclick="copyText('c3', this)">Copy</button>
+        </div>
+      </div>
+
+      <div class="cmd-group">
+        <div class="label">No-install fallback</div>
+        <div class="cmd">
+          <code id="c4">npx zorvex</code>
+          <button class="copy" onclick="copyText('c4', this)">Copy</button>
+        </div>
+      </div>
+
+      <div class="links">
+        <a href="https://github.com/chellamuthukumar001/Zorvex-CLI" target="_blank" rel="noreferrer">
+          GitHub Repository
+        </a>
+        <a href="/install" target="_blank" rel="noreferrer">View install.sh</a>
+        <a href="/install.ps1" target="_blank" rel="noreferrer">View install.ps1</a>
+      </div>
+    </main>
+
+    <script>
+      const origin = window.location.origin;
+      document.getElementById('c2').textContent = `curl -fsSL ${origin}/install | bash`;
+      document.getElementById('c3').textContent = `irm ${origin}/install.ps1 | iex`;
+
+      function copyText(id, btn) {
+        const text = document.getElementById(id).textContent;
+        navigator.clipboard.writeText(text).then(() => {
+          btn.textContent = 'Copied!';
+          setTimeout(() => (btn.textContent = 'Copy'), 1500);
+        });
+      }
+    </script>
+  </body>
+</html>
