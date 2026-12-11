@@ -16,7 +16,7 @@
     "node": ">=18.0.0"
   },
   "bin": {
-    "zorvex": "./dist/cli.js"
+    "zorvex": "dist/cli.js"
   },
   "files": [
     "dist",
