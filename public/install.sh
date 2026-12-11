@@ -55,14 +55,14 @@ printf "Installing %bzorvex%b globally via npm...\n" "$BOLD" "$RESET"
 
 NPM_PREFIX="$(npm config get prefix 2>/dev/null || true)"
 if [ -n "$NPM_PREFIX" ] && [ -w "$NPM_PREFIX" ] || [ -w "${NPM_PREFIX}/lib" ]; then
-  npm install -g zorvex
+  npm install -g @cmk001/zorvex
 elif [ "$(id -u)" -eq 0 ]; then
-  npm install -g zorvex
+  npm install -g @cmk001/zorvex
 else
   printf "%bGlobal npm prefix (%s) is not writable by current user.%b\n" "$YELLOW" "$NPM_PREFIX" "$RESET"
   if command -v sudo >/dev/null 2>&1; then
     printf "Retrying with sudo (or configure a user-writable npm prefix)...\n"
-    sudo npm install -g zorvex
+    sudo npm install -g @cmk001/zorvex
   else
     printf "Run with a user-writable npm prefix: npm config set prefix ~/.npm-global\n"
     exit 1
@@ -73,4 +73,4 @@ printf "\n%b✔ Zorvex installed successfully!%b\n\n" "$GREEN" "$RESET"
 printf "Next steps:\n"
 printf "  1. cd /path/to/your/project\n"
 printf "  2. Run %bzorvex%b to launch the TUI & configure your API key (OpenRouter, Anthropic, OpenAI, Gemini, or Custom)\n" "$CYAN" "$RESET"
-printf "  3. Or run without installing anytime: %bnpx zorvex%b\n\n" "$CYAN" "$RESET"
+printf "  3. Or run without installing anytime: %bnpx @cmk001/zorvex%b\n\n" "$CYAN" "$RESET"

@@ -1,5 +1,5 @@
 {
-  "name": "zorvex",
+  "name": "@cmk001/zorvex",
   "version": "0.1.0",
   "description": "Open-source, terminal-native AI coding agent with full-screen TUI, multi-provider support, diffs, memory, and MCP.",
   "type": "module",

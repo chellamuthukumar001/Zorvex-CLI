@@ -23,8 +23,8 @@ if (-not (Get-Command npm -ErrorAction SilentlyContinue)) {
     exit 1
 }
 
-Write-Host "Installing zorvex globally via npm..."
-& npm install -g zorvex
+Write-Host "Installing @cmk001/zorvex globally via npm..."
+& npm install -g @cmk001/zorvex
 if ($LASTEXITCODE -ne 0) {
     Write-Host "Installation failed (exit code $LASTEXITCODE)." -ForegroundColor Red
     exit $LASTEXITCODE
@@ -36,5 +36,5 @@ Write-Host ""
 Write-Host "Next steps:"
 Write-Host "  1. cd C:\path\to\your\project"
 Write-Host "  2. Run 'zorvex' to launch the TUI and paste your API key (OpenRouter, Anthropic, OpenAI, Gemini, or Custom)"
-Write-Host "  3. Or run anytime without installing: npx zorvex"
+Write-Host "  3. Or run anytime without installing: npx @cmk001/zorvex"
 Write-Host ""

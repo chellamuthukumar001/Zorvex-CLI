@@ -36,7 +36,7 @@ Most AI coding tools lock you into one vendor or hide edits behind opaque prompt
 
 ### npm (Recommended)
 ```bash
-npm install -g zorvex
+npm install -g @cmk001/zorvex
 ```
 
 ### macOS / Linux
@@ -51,7 +51,7 @@ irm https://zorvex-cli.vercel.app/install.ps1 | iex
 
 ### Zero-Install Fallback
 ```bash
-npx zorvex
+npx @cmk001/zorvex
 ```
 
 ---
