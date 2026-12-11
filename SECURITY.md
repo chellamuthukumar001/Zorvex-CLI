@@ -3,7 +3,7 @@
 ## Reporting a Vulnerability
 
 Please do **not** open public GitHub issues for security vulnerabilities.
-Report security issues privately to `security@<MY_DOMAIN>` with reproduction steps and affected versions.
+Report security issues privately via GitHub Security Advisories at `https://github.com/chellamuthukumar001/Zorvex-CLI/security/advisories/new` with reproduction steps and affected versions.
 
 ## Security Model in Zorvex
 

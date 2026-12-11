@@ -1,10 +1,16 @@
 <div align="center">
 
+<img src="./docs/logo.svg" alt="Zorvex Logo" width="96" height="96" />
+
+# Zorvex
+
+**Terminal-Native AI Coding Agent**
+
 ```text
   ███████╗
   ╚══███╔╝
     ███╔╝    Z O R V E X
-   ███╔╝     Terminal-Native AI Coding Agent
+   ███╔╝     Build · Plan · Diff · Remember
   ███████╗
   ╚══════╝
 ```
@@ -44,20 +50,18 @@ npm install -g zorvex
 
 ### macOS / Linux
 ```bash
-curl -fsSL https://<MY_DOMAIN>/install | bash
+curl -fsSL https://zorvex-cli.vercel.app/install | bash
 ```
 
 ### Windows (PowerShell)
 ```powershell
-irm https://<MY_DOMAIN>/install.ps1 | iex
+irm https://zorvex-cli.vercel.app/install.ps1 | iex
 ```
 
 ### Zero-Install Fallback
 ```bash
 npx zorvex
 ```
-
-*(Replace `<MY_DOMAIN>` with your deployed Vercel domain, e.g. `zorvex-cli.vercel.app`, after publishing.)*
 
 ---
 
