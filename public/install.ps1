@@ -1,6 +1,6 @@
 $ErrorActionPreference = "Stop"
 
-$arch = [System.Runtime.InteropServices.RuntimeInformation]::OSArchitecture
+$arch = if ($env:PROCESSOR_ARCHITECTURE) { $env:PROCESSOR_ARCHITECTURE } else { [System.Runtime.InteropServices.RuntimeInformation]::OSArchitecture }
 Write-Host "Zorvex Installer (Windows / $arch)" -ForegroundColor Cyan
 Write-Host ""
 
